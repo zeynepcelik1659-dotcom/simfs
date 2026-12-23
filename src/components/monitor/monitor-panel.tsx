@@ -30,7 +30,7 @@ export function MonitorPanel() {
         className="min-h-0 flex-1 gap-0"
       >
         <div className="border-b px-2 py-1.5">
-          <TabsList className="w-full" variant="line">
+          <TabsList className="w-full [&_button]:gap-1 [&_button]:px-1 [&_button]:text-xs [&_svg]:!size-3.5" variant="line">
             <TabsTrigger value="log" title="İşlem günlüğü">
               <ScrollText /> Günlük
             </TabsTrigger>
