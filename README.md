@@ -9,8 +9,6 @@ güncellenir, dizin girdisi yazılır ve journal kaydı düşülür. Tüm bu ad�
 
 ![SimFS: terminal, dosya ağacı ve canlı izleme paneli](docs/simfs-terminal.png)
 
-Tasarım kararları ve kavramların anlatımı: [proje raporu](docs/RAPOR.md)
-
 ---
 
 ## Kurulum ve çalıştırma
